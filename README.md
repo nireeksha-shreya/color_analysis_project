@@ -29,13 +29,6 @@ The Color Analysis project is an image processing application that analyzes the 
 5. The system generates a color palette.
 6. Results are visualized using graphs and color blocks.
 
-## Installation
-Clone the repository:
-
-
-Install dependencies:
-
-
 ## Applications
 - UI/UX design color selection
 - Brand color analysis
